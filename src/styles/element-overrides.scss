@@ -1,0 +1,53 @@
+// Element Plus theme overrides
+.el-menu {
+  border-right: none !important;
+}
+
+.el-table {
+  --el-table-header-bg-color: #f5f7fa;
+  --el-table-border-color: var(--border-color);
+  font-size: 13px;
+
+  th.el-table__cell {
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+}
+
+.el-card {
+  border-radius: 8px;
+  box-shadow: $card-shadow;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--color-primary);
+  --el-button-border-color: var(--color-primary);
+  --el-button-hover-bg-color: var(--color-primary-light);
+  --el-button-hover-border-color: var(--color-primary-light);
+}
+
+.el-tag {
+  border-radius: 4px;
+}
+
+.el-dialog {
+  border-radius: 8px;
+}
+
+.el-pagination {
+  margin-top: 16px;
+  justify-content: flex-end;
+}
+
+.el-steps {
+  margin-bottom: 24px;
+}
+
+// Dark mode table overrides
+html.dark {
+  .el-table {
+    --el-table-header-bg-color: #2a2a40;
+    --el-table-tr-bg-color: var(--card-bg);
+    --el-table-row-hover-bg-color: #2a2a40;
+  }
+}
